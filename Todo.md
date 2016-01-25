@@ -31,7 +31,15 @@ Please also read **guidlines** below!
 * Follow the Citrine philosophy: no new concepts, no classes, functors, templates, interfaces
 * Follow the Citrine philosophy: no dependencies unless absolutely necessary (siphash), if you need a dep. make the language feature a plugin, the plugin system will be wonderful
 * All pull requests containing substantial code must have unit tests
+* We only support UNIX-like systems, no Windows
+* No feature creep, keep language small, extend with dynamic plugins
+* Keep commits concise
+* Adhere to code style as much as possible
 * Keep it simple
+
+
+
+
 
 
 
