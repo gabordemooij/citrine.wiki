@@ -2,13 +2,17 @@ Welcome to the citrine wiki!
 
 Todo List
 
+# Tasks
+
 Pick any task you like!
 
 Announce your pick in the groups forum and I'll add your name.
 All pull requests should include proper unit tests.
+Please also read **guidlines** below!
 
-* add source code documentation compatible with sman.ctr
-* refine sman.ctr
+* propose better object and message names
+* handy macros for repetitive tasks in code
+* use better random functions for OpenBSD
 * find segfaults and memory issues and fix them
 * add more tests
 * proper date/time objects
@@ -19,6 +23,15 @@ All pull requests should include proper unit tests.
 * better error handling, line numbers
 * better exception implementation (now just mutes messages)
 * write programs in Citrine
+
+# Guidelines
+
+* Gatekeeper Gabor decides what features will be merged in
+* Follow the Citrine philosophy: no new syntax unless absolutely necessary, less is more
+* Follow the Citrine philosophy: no new concepts, no classes, functors, templates, interfaces
+* Follow the Citrine philosophy: no dependencies unless absolutely necessary (siphash), if you need a dep. make the language feature a plugin, the plugin system will be wonderful
+* All pull requests containing substantial code must have unit tests
+* Keep it simple
 
 
 
