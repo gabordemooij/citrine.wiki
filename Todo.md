@@ -10,6 +10,10 @@ Announce your pick in the groups forum and I'll add your name.
 All pull requests should include proper unit tests.
 Please also read **guidlines** below!
 
+* Fix issues
+* Redesign string methods (from:to:)
+* Add Low level bit-mask operations
+* Test and refine GC
 * propose better object and message names
 * handy macros for repetitive tasks in code
 * use better random functions for OpenBSD
