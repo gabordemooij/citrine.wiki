@@ -2,6 +2,24 @@ Welcome to the citrine wiki!
 
 Todo List
 
+# Plugins you can write
+
+* Alternative GET/POST plugins
+* Cookie plugin
+* Session plugin
+* File Upload plugin
+* Postgres plugin
+* Mysql plugin
+* MariaDB plugin
+* SQLite plugin
+* JSON plugin
+* XML plugin
+* Crypt plugin
+* Hash plugin
+* Networking plugin
+etc...
+
+
 # Tasks
 
 Pick any task you like!
@@ -12,6 +30,7 @@ Please also read **guidlines** below!
 
 * Fix issues
 * Redesign string methods (from:to:)
+* POSIX Regex support
 * Add Low level bit-mask operations
 * Test and refine GC
 * propose better object and message names
