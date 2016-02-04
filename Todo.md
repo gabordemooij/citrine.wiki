@@ -20,7 +20,7 @@ Todo List
 etc...
 
 
-# Tasks
+# Stuff you can do
 
 Pick any task you like!
 
