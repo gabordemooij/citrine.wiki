@@ -46,23 +46,3 @@ Please also read **guidlines** below!
 * better error handling, line numbers
 * better exception implementation (now just mutes messages)
 * write programs in Citrine
-
-# Guidelines
-
-* Gatekeeper Gabor decides what features will be merged in
-* Follow the Citrine philosophy: no new syntax unless absolutely necessary, less is more
-* Follow the Citrine philosophy: no new concepts, no classes, functors, templates, interfaces
-* Follow the Citrine philosophy: no dependencies unless absolutely necessary (siphash), if you need a dep. make the language feature a plugin, the plugin system will be wonderful
-* All pull requests containing substantial code must have unit tests
-* We only support UNIX-like systems, no Windows
-* No feature creep, keep language small, extend with dynamic plugins
-* Keep commits concise
-* Adhere to code style as much as possible
-* Keep it simple
-
-
-
-
-
-
-
