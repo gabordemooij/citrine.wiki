@@ -1,7 +1,7 @@
 
-Package Information
+# Package Information
 
-Files
+## Files
 
 * citrine.h    - contains all function definitions, macros and constants for Citrine
 * citrine.c    - main application
@@ -18,13 +18,13 @@ Files
 * util.c       - Plugin loader, Serializer and other tools
 * siphash.*    - Siphash library by Marek Majkowski MIT Licensed
 
-Core Plugins
+## Core Plugins
 
 * plugins/percolator/percolator.c - example plugin
 * plugins/request/request.c       - GET/POST support, Storm Server
 * plugins/request/ccgi-1.2        - CCGI Library by Stephen C. Losen LGPL Licensed
 
-Misc
+## Misc
 
 * LICENSE           - contains License info (BSD)
 * README.md         - Readme text file (for display on github)
